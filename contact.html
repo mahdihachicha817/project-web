@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Mahdi Hachicha</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ===== EN-TÊTE + MENU DE NAVIGATION ===== -->
+    <header>
+        <h1>Mahdi Hachicha</h1>
+        <p class="titre">Réseaux Informatiques &bull; Sécurité Réseau &bull; Développement SaaS</p>
+        <nav>
+            <ul class="menu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="parcours.html">Parcours</a></li>
+                <li><a href="competences.html">Compétences</a></li>
+                <li><a href="stages.html">Stages</a></li>
+                <li><a href="evenements.html">Événements</a></li>
+                <li><a href="matieres.html">Matières</a></li>
+                <li><a href="passions.html">Passions</a></li>
+                <li><a href="quiz.html">Quiz</a></li>
+                <li><a href="contact.html" class="actif">Contact</a></li>
+                <li><a href="temoignage.html">Témoignage IIT</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="contact">
+            <h2>Me contacter</h2>
+            <p>Remplissez ce formulaire pour m'envoyer un email. Votre logiciel de messagerie s'ouvrira avec le message prêt à être envoyé.</p>
+
+            <form action="mailto:Mahdoun.hachicha28072003@gmail.com" method="post" enctype="text/plain">
+                <fieldset>
+                    <legend>Vos informations</legend>
+
+                    <label for="nom">Nom et prénom :</label><br>
+                    <input type="text" id="nom" name="nom" required><br>
+
+                    <label for="email">Adresse email :</label><br>
+                    <input type="email" id="email" name="email" required><br>
+
+                    <label for="sujet">Sujet :</label><br>
+                    <select id="sujet" name="sujet">
+                        <option value="Stage">Proposition de stage</option>
+                        <option value="Emploi">Proposition d'emploi</option>
+                        <option value="Projet">Collaboration sur un projet</option>
+                        <option value="Autre">Autre</option>
+                    </select><br>
+
+                    <label for="message">Message :</label><br>
+                    <textarea id="message" name="message" rows="6" required></textarea>
+                </fieldset>
+
+                <button type="submit">Envoyer</button>
+                <button type="reset">Effacer</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- ===== PIED DE PAGE ===== -->
+    <footer>
+        <p>&copy; 2026 Mahdi Hachicha &bull; <a href="https://www.linkedin.com/in/mahdi-hachicha-271526223/" target="_blank">LinkedIn</a></p>
+    </footer>
+
+</body>
+</html>

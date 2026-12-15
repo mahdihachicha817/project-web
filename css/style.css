@@ -273,3 +273,24 @@ footer {
     color: #718096;
     margin-top: 20px;
 }
+
+.photo-profil {
+    float: right;
+    width: 180px;
+    margin: 0 0 10px 20px;
+}
+
+.photo-profil img {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+#biographie {
+    overflow: hidden;
+}
+
+.photo-profil figcaption {
+    text-align: center;
+    font-size: small;
+}
